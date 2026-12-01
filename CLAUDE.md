@@ -169,6 +169,11 @@ Ids that look wrong are right: xmltvfr keeps pre-rename ids (`NT1.fr` is TFX, `N
 
 Page reachability is **not** in the integration suite for these lists: ITV's Akamai front stalls non-browser clients after the TLS handshake, Channel 5 is geo-blocked, and CNews/L'Équipe/France 24 answer bot challenges. ITV's `watch?channel=` URLs and those three were confirmed via recent Wayback captures instead; the integration test checks the guide ids, which *are* probeable.
 
+## Git
+
+Commits go straight to `main`, pushed in the same step: no branches, no PRs
+(still only after asking).
+
 ## Quality gates
 
 All three pass; keep them passing.
